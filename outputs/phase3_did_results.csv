@@ -1,0 +1,5 @@
+outcome,exposure,beta,se,t,p,n_obs
+log_emp,aiie_z,0.0261,0.0396,0.66,0.5103,190
+log_emp,aiie_lm_z,0.0332,0.0412,0.81,0.421,190
+log_rwage,aiie_z,0.018,0.0095,1.89,0.0607,190
+log_rwage,aiie_lm_z,0.0209,0.0088,2.38,0.0187,190

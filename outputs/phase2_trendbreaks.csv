@@ -1,0 +1,7 @@
+series,method,detail,pre_slope_ann,post_slope_ann
+log productivity,Chow @ 2020-01-01,"F=7.92, p=0.0005",0.02,0.016
+log productivity,Chow @ 2022-10-01,"F=7.09, p=0.0011",0.02,0.026
+log productivity,"Bai-Perron (2 breaks, ruptures)",1997-07-01; 2008-10-01,,
+log labor share,Chow @ 2020-01-01,"F=6.08, p=0.0028",-0.003,-0.011
+log labor share,Chow @ 2022-10-01,"F=4.43, p=0.0132",-0.003,-0.001
+log labor share,"Bai-Perron (2 breaks, ruptures)",2002-07-01; 2008-10-01,,

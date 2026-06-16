@@ -1,0 +1,45 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cached FRED data (re-downloadable) — ignore contents but keep folder structure
+data/raw/*
+!data/raw/aioe/
+data/raw/aioe/*
+!data/raw/aioe/.gitkeep
+
+# Derived data (regenerable) — keep the folder, ignore contents
+data/derived/*
+!data/derived/.gitkeep
+
+
+# Environment variables
+.env
+.env.local
+
+# Junie
+.junie/
